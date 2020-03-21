@@ -3,19 +3,19 @@
 |序号| 方法|技巧描述 | 出数 | 删数 |绘制提示数|绘制链
 |--| -- | -- | -- |--|--|--
 |1|唯一余数|:ok_hand:|:ok_hand:|:o:|:ok_hand:|:o:
-|2|宫排除|:ok_hand:|-|-|-|:o:
-|3|列排除|:ok_hand:|-|-|-|:o:
-|4|行排除|:ok_hand:|-|-|-|:o:
+|2|宫排除|:ok_hand:|:ok_hand:|:o:|:ok_hand:|:o:
+|3|列排除|:ok_hand:|:ok_hand:|:o:|:ok_hand:|:o:
+|4|行排除|:ok_hand:|:ok_hand:|:o:|:ok_hand:|:o:
 |5|宫区块|:ok_hand:|-|-|-|:o:
 |6|行区块|:ok_hand:|-|-|-|:o:
 |7|列区块|:ok_hand:|-|-|-|:o:
 |8|级联区块|-|-|-|-|-
-|9|隐性数对|:ok_hand:|-|-|-|-
-|10|隐性三数组|:ok_hand:|-|-|-|-
-|11|隐性四数组|:ok_hand:|-|-|-|-
-|12|显性数对|:ok_hand:|-|-|-|-
-|13|显性三数组|:ok_hand:|-|-|-|-
-|14|显性四数组|:ok_hand:|-|-|-|-
+|9|隐性数对|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|10|隐性三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|11|隐性四数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|12|显性数对|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|13|显性三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|14|显性四数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |15|区块数组|-|:ok_hand:|-|-|-
 |16|WWing(首尾数对匹配法)|-|:ok_hand:|-|-|-
 |17|LocalWing(拐角匹配法)|-|:ok_hand:|-|-|-
@@ -25,7 +25,7 @@
 |21|SashimiXwing|-|-|-|-|-   
 |22|SiameseXwing|-|-|-|-|-
 |23|XWing|-|:ok_hand:|-|-|-
-|24|XYWing|-|:ok_hand:|-|-|-
+|24|XYWing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |25|XYZWing|-|:ok_hand:|-|-|-
 |26|WXYZWing|-|:ok_hand:|-|-|-
 |27|VWXYZWing|-|:ok_hand:|-|-|-
