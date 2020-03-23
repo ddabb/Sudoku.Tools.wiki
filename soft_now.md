@@ -82,7 +82,7 @@
 |78|XRSize10|-|-|-|-|-
 |79|XRSize12|-|-|-|-|-
 |80|XRSize14|-|-|-|-|-
-|81|BugType1|-|:ok_hand:|-|-|-
+|81|BugType1|-|:ok_hand:|:o:|-|-
 |82|LockedCandidates|-|-|-|-|-
 |83|EmptyRectangle|-|:ok_hand:|-|-|-
 |84|DiscontinuousNiceLoop|-|-|-|-|-
