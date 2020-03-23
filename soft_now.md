@@ -6,9 +6,9 @@
 |2|宫排除|:ok_hand:|:ok_hand:|:o:|:ok_hand:|:o:
 |3|列排除|:ok_hand:|:ok_hand:|:o:|:ok_hand:|:o:
 |4|行排除|:ok_hand:|:ok_hand:|:o:|:ok_hand:|:o:
-|5|宫区块|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
-|6|行区块|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
-|7|列区块|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
+|5|宫区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|6|行区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|7|列区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |8|级联区块|-|:ok_hand:|:ok_hand:|-|:o:
 |9|隐性数对|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |10|隐性三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
