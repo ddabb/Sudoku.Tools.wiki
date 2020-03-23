@@ -85,7 +85,7 @@
 |81|BugType1|-|:ok_hand:|:o:|-|-
 |82|LockedCandidates|-|-|-|-|-
 |83|EmptyRectangle|-|:ok_hand:|-|-|-
-|84|DiscontinuousNiceLoop|-|-|-|-|-
+|84|DiscontinuousNiceLoop|-|:ok_hand:|:ok_hand:|-|-
 |85|CannibalisticAIC|-|-|-|-|-
 |86|AlignedPairExclusion|-|-|-|-|-
 |87|AlignedTripleExclusion|-|-|-|-|-
