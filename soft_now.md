@@ -9,7 +9,7 @@
 |5|宫区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |6|行区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |7|列区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
-|8|级联区块|-|:ok_hand:|:ok_hand:|-|:o:
+|8|级联区块|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |9|隐性数对|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |10|隐性三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |11|隐性四数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
@@ -24,7 +24,7 @@
 |20|FinnedXwing|-|-|-|-|-   
 |21|SashimiXwing|-|-|-|-|-   
 |22|SiameseXwing|-|-|-|-|-
-|23|XWing|-|:ok_hand:|-|-|-
+|23|XWing|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |24|XYWing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |25|XYZWing|-|:ok_hand:|-|-|-
 |26|WXYZWing|-|:ok_hand:|-|-|-
