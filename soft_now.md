@@ -16,7 +16,7 @@
 |12|显性数对|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |13|显性三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |14|显性四数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
-|15|区块数组|-|:ok_hand:|:ok_hand:|-|-
+|15|区块数组|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |16|WWing(首尾数对匹配法)|-|:ok_hand:|:ok_hand:|-|-
 |17|LocalWing(拐角匹配法)|-|:ok_hand:|:ok_hand:|-|-
 |18|HybridWing(杂合匹配法)|-|:ok_hand:|:ok_hand:|-|-
