@@ -90,9 +90,9 @@
 |86|EmptyRectangle|-|:ok_hand:|-|-|-
 |87|DiscontinuousNiceLoop|-|:ok_hand:|:ok_hand:|-|-
 |88|CannibalisticAIC|-|-|-|-|-
-|89|AlignedPairExclusion|-|-|-|-|-
-|90|AlignedTripleExclusion|-|-|-|-|-
-|91|AlignedQuadrupleExclusion|-|-|-|-|-
+|89|AlignedPairExclusion|-|:ok_hand:|:ok_hand:|-|-
+|90|AlignedTripleExclusion|-|:ok_hand:|:ok_hand:|-|-
+|91|AlignedQuadrupleExclusion|-|:ok_hand:|:ok_hand:|-|-
 |92|ALPBasicType|-|-|-|-|-
 |93|ALPExtendedType|-|-|-|-|-
 |94|ALTBasicType|-|-|-|-|-
