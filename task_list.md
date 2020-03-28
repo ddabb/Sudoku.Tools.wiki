@@ -67,12 +67,12 @@
 |63|TurbotFishNormal|-|:ok_hand:|-|-|-
 |64|RemotePair|-|:ok_hand:|:o:|-|-
 |65|FinnedSwordfish|-|-|-|-|-
-|66|Imcompleted|-|:ok_hand:|:ok_hand:|-|-
+|66|ImcompletedSwordfish|-|:ok_hand:|:ok_hand:|-|-
 |67|SashimiSwordfish|-|-|-|-|-
 |68|SiameseSwordfish|-|-|-|-|-
 |69|Swordfish|-|:ok_hand:|:ok_hand:|-|-
 |70|FinnedJeffyfish|-|-|-|-|-
-|71|Imcompleted|-|:ok_hand:|:ok_hand:|-|-
+|71|ImcompletedJeffyfish|-|:ok_hand:|:ok_hand:|-|-
 |72|SashimiJellyfish|-|-|-|-|-     
 |73|SiameseJeffyfish|-|-|-|-|-
 |74|Jellyfish|-|:ok_hand:|:ok_hand:|-|-
