@@ -1,3 +1,6 @@
+## 软件现状
+
+* [软件现状](https://github.com/ddabb/Sudoku.Tools/wiki/task_list)
 ## 基础文档
 
 * [宮排除](https://github.com/ddabb/Sudoku.Tools/wiki/%e5%ae%ae%e6%8e%92%e9%99%a4)

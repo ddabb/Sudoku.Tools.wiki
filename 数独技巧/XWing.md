@@ -1,4 +1,3 @@
-**该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成**
 
 ## 技巧描述
 若候选数a在特定两行，只出现在特定两列，且这四个候选数位于4个宫内，则这两行两列的其余单元格中不包含候选数a；
@@ -10,3 +9,4 @@
 
 ## 删数示例
 000300100500401090001028600090800001008017002010040800004085000300102040002634000
+该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成
