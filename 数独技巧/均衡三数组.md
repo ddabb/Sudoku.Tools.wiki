@@ -1,1 +1,1 @@
-**该文件由 https://github.com/ddabb/Sudoku.Tools/tree/master/Sudoku.GenWiki 自动生成**
+**该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成**
