@@ -1,4 +1,4 @@
-**该文件由Sudoku.GenWiki自动生成**
+**该文件由https://github.com/ddabb/Sudoku.Tools/tree/master/Sudoku.GenWiki自动生成**
 
 ## 技巧描述
 若五个单元格的候选数满足VZ,WZ,XZ,YZ,WXYZ形式，且VWXYZ位于VZ,WZ,XZ,YZ的共同相关格上，则VZ,WZ,XZ,YZ,XYZ的其余共同相关格不包含候选数Z。

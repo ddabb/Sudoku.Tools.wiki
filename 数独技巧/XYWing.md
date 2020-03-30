@@ -1,4 +1,4 @@
-**该文件由Sudoku.GenWiki自动生成**
+**该文件由https://github.com/ddabb/Sudoku.Tools/tree/master/Sudoku.GenWiki自动生成**
 
 ## 技巧描述
 若三个双候选单元格的候选数满足XZ,YZ,XY形式，且XY位于XZ,YZ的共同相关格上，则XZ,YZ的其余共同相关格不包含候选数Z。
