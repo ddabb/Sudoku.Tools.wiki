@@ -1,1 +1,1 @@
-该文件由Sudoku.GenWiki自动生成
+**该文件由Sudoku.GenWiki自动生成**
