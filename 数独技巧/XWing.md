@@ -1,4 +1,4 @@
-**该文件由https://github.com/ddabb/Sudoku.Tools/tree/master/Sudoku.GenWiki自动生成**
+**该文件由 https://github.com/ddabb/Sudoku.Tools/tree/master/Sudoku.GenWiki 自动生成**
 
 ## 技巧描述
 若候选数a在特定两行，只出现在特定两列，且这四个候选数位于4个宫内，则这两行两列的其余单元格中不包含候选数a；
