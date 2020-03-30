@@ -9,15 +9,15 @@
 |5|宫区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |6|行区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |7|列区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
-|8|级联区块|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|8|级联区块|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |9|隐性数对|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |10|隐性三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |11|隐性四数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |12|显性数对|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |13|显性三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |14|显性四数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
-|15|区块三数组|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
-|16|区块四数组|-|-|-|-|-
+|15|区块三数组|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|16|区块四数组|:ok_hand:|-|-|-|-
 |17|跨区数组|-|-|-|-|-
 |18|假数组/伪数组|-|-|-|-|-
 |19|WWing(首尾数对匹配法)|-|:ok_hand:|:ok_hand:|-|-
@@ -90,7 +90,7 @@
 |86|XRSize14|-|:ok_hand:|-|-|-
 |87|BugType1|-|:ok_hand:|:o:|-|-
 |88|LockedCandidates|-|-|-|-|-
-|89|EmptyRectangle|-|:ok_hand:|-|-|-
+|89|EmptyRectangle|-|:ok_hand:|:ok_hand:|:ok_hand:|-
 |90|DiscontinuousNiceLoop|-|:ok_hand:|:ok_hand:|-|-
 |91|CannibalisticAIC|-|-|-|-|-
 |92|AlignedPairExclusion|-|:ok_hand:|:ok_hand:|-|-
