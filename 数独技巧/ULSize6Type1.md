@@ -6,6 +6,6 @@
 489172005651403002273056004300718459597364821814529003905001047748005006130047598
 
 <p align= "center" >
- <img src = "/ddabb/Sudoku.Tools/blob/master/Images/AssignmentExample/%55%4c%53%69%7a%65%36%54%79%70%65%31%2e%6a%70%67%3f%72%61%77%3d%74%72%75%65" />
+ <img src = "/ddabb/Sudoku.Tools/blob/master/Images/AssignmentExample/%55%4c%53%69%7a%65%36%54%79%70%65%31%2e%6a%70%67" />
  </p>
 该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成
