@@ -5,7 +5,7 @@
 ## 出数示例
 417329586056010000038050000581290640629540801374100295193405700745032000862971354
 
-< p align = "center" >
- < img src = "https://github.com/ddabb/Sudoku.Tools/wiki/AssignmentExample/%55%4c%53%69%7a%65%36%54%79%70%65%33%2e%6a%70%67" />
- </ p >
+<p align= "center" >
+ <img src = "https://github.com/ddabb/Sudoku.Tools/wiki/AssignmentExample/%55%4c%53%69%7a%65%36%54%79%70%65%33%2e%6a%70%67" />
+ </p>
 该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成
