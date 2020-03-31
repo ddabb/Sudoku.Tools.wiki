@@ -1,1 +1,7 @@
+
+## 技巧描述
+
+
+## 出数示例
+521738000649010837783649152470090000190060000236087590917854326054026000062970405
 该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成

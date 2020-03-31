@@ -1,1 +1,7 @@
+
+## 技巧描述
+
+
+## 删数示例
+032710000000623704000809302020530100701206803300100420203401000010900230000302541
 该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成
