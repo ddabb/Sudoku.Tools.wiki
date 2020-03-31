@@ -6,7 +6,7 @@
 000400006200000970000005038006040003000601002800050760592104087074500009100002045
 
 <p align= "center" >
- <img src = "https://github.com/ddabb/Sudoku.Tools/wiki/AssignmentExample/%58%52%53%69%7a%65%36%54%79%70%65%33%2e%6a%70%67" />
+ <img src = "https://github.com/ddabb/Sudoku.Tools/Images/AssignmentExample/%58%52%53%69%7a%65%36%54%79%70%65%33%2e%6a%70%67" />
  </p>
 
 ## 删数示例
