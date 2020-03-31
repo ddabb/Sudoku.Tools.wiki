@@ -6,6 +6,6 @@
 000800400203060050070050060092480010718526943000009280020090070537248691901005000
 
 <p align= "center" >
- <img src = "https://github.com/ddabb/Sudoku.Tools/Images/EliminationExample/%46%69%6e%6e%65%64%58%77%69%6e%67%2e%6a%70%67" />
+ <img src = "/ddabb/Sudoku.Tools/blob/master/Images/EliminationExample/%46%69%6e%6e%65%64%58%77%69%6e%67%2e%6a%70%67%3f%72%61%77%3d%74%72%75%65" />
  </p >
 该文件由 https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs 自动生成
