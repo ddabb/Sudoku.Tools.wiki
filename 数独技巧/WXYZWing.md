@@ -11,4 +11,5 @@
 
 ## 出数描述
 所以R1C9是  7		
+
 该文件由[AutoGenWiki.cs](https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs)自动生成

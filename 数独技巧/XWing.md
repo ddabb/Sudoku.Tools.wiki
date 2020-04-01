@@ -16,6 +16,7 @@ R19C14的7构成XWing
 所以R1C7不能为7
 所以R3C7是  7		
 
+
 ## 删数示例
 000300100500401090001028600090800001008017002010040800004085000300102040002634000
 
@@ -27,4 +28,5 @@ R19C14的7构成XWing
 R28C29的8构成XWing
 所以R9C2不能为8
 		
+
 该文件由[AutoGenWiki.cs](https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs)自动生成
