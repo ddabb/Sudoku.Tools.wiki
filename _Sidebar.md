@@ -72,6 +72,7 @@
 * [SashimiJellyfish](https://github.com/ddabb/Sudoku.Tools/wiki/%53%61%73%68%69%6d%69%4a%65%6c%6c%79%66%69%73%68)
 * [SiameseJeffyfish](https://github.com/ddabb/Sudoku.Tools/wiki/%53%69%61%6d%65%73%65%4a%65%66%66%79%66%69%73%68)
 * [FinnedJeffyfish](https://github.com/ddabb/Sudoku.Tools/wiki/%46%69%6e%6e%65%64%4a%65%66%66%79%66%69%73%68)
+* [ImcompletedSwordfish](https://github.com/ddabb/Sudoku.Tools/wiki/%49%6d%63%6f%6d%70%6c%65%74%65%64%53%77%6f%72%64%66%69%73%68)
 * [Jellyfish](https://github.com/ddabb/Sudoku.Tools/wiki/%4a%65%6c%6c%79%66%69%73%68)
 * [HiddenAR](https://github.com/ddabb/Sudoku.Tools/wiki/%48%69%64%64%65%6e%41%52)
 * [LockedSubset](https://github.com/ddabb/Sudoku.Tools/wiki/%4c%6f%63%6b%65%64%53%75%62%73%65%74)
@@ -103,3 +104,4 @@
 * [强制链(关)](https://github.com/ddabb/Sudoku.Tools/wiki/%e5%bc%ba%e5%88%b6%e9%93%be%28%e5%85%b3%29)
 * [DymanicForcingChain](https://github.com/ddabb/Sudoku.Tools/wiki/%44%79%6d%61%6e%69%63%46%6f%72%63%69%6e%67%43%68%61%69%6e)
 * [NishioForcingChains](https://github.com/ddabb/Sudoku.Tools/wiki/%4e%69%73%68%69%6f%46%6f%72%63%69%6e%67%43%68%61%69%6e%73)
+* [ImcompletedJellyfish](https://github.com/ddabb/Sudoku.Tools/wiki/%49%6d%63%6f%6d%70%6c%65%74%65%64%4a%65%6c%6c%79%66%69%73%68)
