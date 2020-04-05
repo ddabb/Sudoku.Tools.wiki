@@ -10,6 +10,8 @@
  </p>
 
 ## 出数描述
-R1C4R6C8R6C4R1C7R2C8所以R7C8是  4		
+R1C7,R16C4,R26C8构成4和6的Local-Wing		
+所以R6C8不能为4		
+所以R7C8是  4		
 
 该文件由[AutoGenWiki.cs](https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs)自动生成
