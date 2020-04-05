@@ -6,7 +6,7 @@
 869453721000921568215800439621534987407610352000200146000102803932785614100340205
 
 <p align= "center" >
- <img src = "/ddabb/Sudoku.Tools/blob/master/Images/AssignmentExample/%58%59%5a%57%69%6e%67%2e%6a%70%67" />
+ <img src = "/ddabb/Sudoku.Tools/blob/master/Images/AssignmentExample/%58%59%5a%2d%57%69%6e%67%2e%6a%70%67" />
  </p>
 
 ## 出数描述

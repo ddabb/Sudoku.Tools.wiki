@@ -1,12 +1,12 @@
 
 ## 技巧描述
-请联系作者,要求其补充描述。
+参考链文本
 
 ## 删数示例
 000058793093074185578931462010582934005169000982347651054726019009015006060093500
 
 <p align= "center" >
- <img src = "/ddabb/Sudoku.Tools/blob/master/Images/EliminationExample/%e5%88%86%e8%a3%82%e5%8c%b9%e9%85%8d%e6%b3%95%2e%6a%70%67" />
+ <img src = "/ddabb/Sudoku.Tools/blob/master/Images/EliminationExample/%53%70%6c%69%74%2d%57%69%6e%67%2e%6a%70%67" />
  </p >
 
 ## 删数描述

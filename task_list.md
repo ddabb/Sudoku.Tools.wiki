@@ -34,11 +34,11 @@
 |16|区块四数组|:ok_hand:|-|-|-|-
 |17|跨区数组|-|-|-|-|-
 |18|假数组/伪数组|-|-|-|-|-
-|19|M-Wing|-|:ok_hand:|:ok_hand:|-|-
+|19|M-Wing|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |20|W-Wing(首尾数对匹配法)|-|:ok_hand:|:ok_hand:|-|-
-|21|Local-Wing(拐角匹配法)|-|:ok_hand:|:ok_hand:|-|-
-|22|Hybrid-Wing(杂合匹配法)|-|:ok_hand:|:ok_hand:|-|-
-|23|Split-Wing(分裂匹配法)|-|:ok_hand:|:ok_hand:|-|-
+|21|Local-Wing(拐角匹配法)|:ok_hand:|:ok_hand:|:ok_hand:|-|-
+|22|Hybrid-Wing(杂合匹配法)|:ok_hand:|:ok_hand:|:ok_hand:|-|-
+|23|Split-Wing(分裂匹配法)|:ok_hand:|:ok_hand:|:ok_hand:|-|-
 |24|Finned-Xwing|-|:ok_hand:|:ok_hand:|-|-   
 |25|SashimiXwing|-|-|-|-|-   
 |26|SiameseXwing|-|-|-|-|-
