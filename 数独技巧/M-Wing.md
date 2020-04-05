@@ -10,7 +10,7 @@
  </p>
 
 ## 出数描述
-链文本：R2C7=R8C7(1-6)=R5C7-R5C2(6-1)=>R2C2<>1
+链文本：R2C7=R8C7(1-6)=R5C7-R5C2(6-1)=>R2C2<>1		
 所以R5C2是  1		
 
 该文件由[AutoGenWiki.cs](https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs)自动生成

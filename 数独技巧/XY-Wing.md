@@ -10,8 +10,8 @@
  </p>
 
 ## 出数描述
-R8C5,R7C68构成xy-Wing
-R7C8,R8C5共同影响区域不能为8
+R8C5,R7C68构成xy-Wing		
+R7C8,R8C5共同影响区域不能为8		
 所以R8C7是  6		
 
 该文件由[AutoGenWiki.cs](https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs)自动生成
