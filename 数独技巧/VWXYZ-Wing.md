@@ -7,6 +7,7 @@
 <p align= "center" >
  <img src = "/ddabb/Sudoku.Tools/blob/master/Images/EliminationExample/%56%57%58%59%5a%2d%57%69%6e%67%2e%6a%70%67" />
  </p >
-**数独特征码**893000076756080304142673859580020003429036705630000002214568937368297541975314008		
+## 删数数独特征码
+893000076756080304142673859580020003429036705630000002214568937368297541975314008		
 
 该文件由[AutoGenWiki.cs](https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs)自动生成
