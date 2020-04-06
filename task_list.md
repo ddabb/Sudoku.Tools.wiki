@@ -57,9 +57,9 @@
 |39|DymanicForcingChain|-|-|-|-|-
 |40|URType1|-|:ok_hand:|-|-|:o:
 |41|URType2|-|:ok_hand:|-|-|:o:
-|42|URType3NakedPair|-|:ok_hand:|:ok_hand:|-|:o:
-|43|URType3NakedTriple|-|:ok_hand:|:ok_hand:|-|:o:
-|44|URType3NakedQuadruple|-|:ok_hand:|:ok_hand:|-|:o:
+|42|URType3NakedPair|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|43|URType3NakedTriple|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|44|URType3NakedQuadruple|-|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |45|URType3HiddenPair|-|:ok_hand:|:ok_hand:|-|:o:
 |46|URType3HiddenTriple|-|:ok_hand:|:ok_hand:|-|:o:
 |47|URType3HiddenQuadruple|-|:ok_hand:|:ok_hand:|-|:o:
