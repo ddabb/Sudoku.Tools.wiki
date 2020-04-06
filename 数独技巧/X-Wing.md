@@ -5,7 +5,6 @@
 
 
 ## 出数示例
-050092000200508900900106025395467218621859473487001596500904002049003057002015049
 
 <p align= "center" >
  <img src = "/ddabb/Sudoku.Tools/blob/master/Images/AssignmentExample/%58%2d%57%69%6e%67%2e%6a%70%67" />
@@ -16,9 +15,9 @@ R19C14的7构成X-Wing
 所以R1C7不能为7		
 所以R3C7是  7		
 
+**数独特征码：**050092000200508900900106025395467218621859473487001596500904002049003057002015049
 
 ## 删数示例
-000300100500401090001028600090800001008017002010040800004085000300102040002634000
 
 <p align= "center" >
  <img src = "/ddabb/Sudoku.Tools/blob/master/Images/EliminationExample/%58%2d%57%69%6e%67%2e%6a%70%67" />
@@ -29,4 +28,5 @@ R28C29的8构成X-Wing
 所以R9C2不能为8		
 		
 
+**数独特征码：**000300100500401090001028600090800001008017002010040800004085000300102040002634000
 该文件由[AutoGenWiki.cs](https://github.com/ddabb/Sudoku.Tools/blob/master/Sudoku.GenWiki/AutoGenWiki.cs)自动生成
