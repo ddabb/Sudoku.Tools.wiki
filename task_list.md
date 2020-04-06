@@ -64,7 +64,7 @@
 |46|URType3HiddenTriple|-|:ok_hand:|:ok_hand:|-|-
 |47|URType3HiddenQuadruple|-|:ok_hand:|:ok_hand:|-|-
 |48|URType4|-|:ok_hand:|-|-|-
-|49|IncompletedURType1|-|-|-|-|-
+|49|ImcompletedURType1|-|-|-|-|-
 |50|ImcompletedURType2|-|-|-|-|-
 |51|ImcompletedURType3|-|-|-|-|-
 |52|ImcompletedURType4|-|-|-|-|-
