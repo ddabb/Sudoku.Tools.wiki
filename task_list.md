@@ -44,9 +44,9 @@
 |26|SiameseXwing|-|-|-|-|-
 |27|X-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |28|XY-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
-|29|XYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
-|30|WXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
-|31|VWXY-ZWing|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
+|29|XYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|30|WXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|31|VWXY-ZWing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |32|Incomplete WXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
 |33|Incomplete VWXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
 |34|XYChain(双格值链)|-|-|-|-|-
