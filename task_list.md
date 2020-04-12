@@ -47,8 +47,8 @@
 |29|XYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |30|WXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |31|VWXY-ZWing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
-|32|Incomplete WXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
-|33|Incomplete VWXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|-|:o:
+|32|Incomplete WXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
+|33|Incomplete VWXYZ-Wing|:ok_hand:|:ok_hand:|:ok_hand:|:ok_hand:|:o:
 |34|XYChain(双格值链)|-|-|-|-|-
 |35|ForcingChain(on)强制链(开)|-|:ok_hand:|-|-|-
 |36|ForcingChain(off)强制链(关)|-|-|-|-|-
